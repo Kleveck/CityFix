@@ -1,0 +1,208 @@
+<resources>
+    <string name="app_name">CityFix</string>
+
+    <!-- Barra de topo -->
+    <string name="action_back">Voltar</string>
+    <string name="action_toggle_view">Alternar visualização</string>
+    <string name="action_add_incident">Reportar ocorrência</string>
+
+    <!-- Lista -->
+    <string name="no_incidents">Sem ocorrências registadas.</string>
+    <string name="no_media">Sem fotografia</string>
+
+    <!-- Detalhe -->
+    <string name="incident_not_found">Ocorrência não encontrada.</string>
+    <string name="action_edit_incident">Editar ocorrência</string>
+    <string name="action_delete_incident">Apagar ocorrência</string>
+    <string name="label_category">Categoria: %1$s</string>
+    <string name="label_status">Estado: %1$s</string>
+    <string name="label_situation">Situação: %1$s</string>
+    <string name="label_scope">Alcance: %1$s</string>
+    <string name="label_coordinates">Coordenadas: %1$s, %2$s</string>
+    <string name="no_coordinates">Localização por definir</string>
+    <string name="delete_title">Apagar ocorrência?</string>
+    <string name="delete_text">Esta ocorrência vai ser removida definitivamente.</string>
+    <string name="delete_confirm">Apagar</string>
+    <string name="cancel">Cancelar</string>
+
+    <!-- Formulário -->
+    <string name="field_title">Título</string>
+    <string name="field_description">Descrição</string>
+    <string name="field_category">Categoria</string>
+    <string name="field_situation">Situação</string>
+    <string name="field_scope">Alcance</string>
+    <string name="field_address">Morada / Localização</string>
+    <string name="label_select_location">Selecione a localização no mapa:</string>
+    <string name="action_save">Gravar</string>
+    <string name="error_title_empty">O título não pode estar vazio</string>
+    <string name="error_description_short">A descrição tem de ter pelo menos 10 caracteres</string>
+
+    <!-- Valores dos enums -->
+    <string name="situation_damage">Dano</string>
+    <string name="situation_malfunction">Avaria</string>
+    <string name="situation_destruction">Destruição</string>
+    <string name="situation_theft">Roubo</string>
+    <string name="scope_public">Público</string>
+    <string name="scope_private">Privado</string>
+    <string name="status_open">Aberto</string>
+    <string name="status_info_requested">Pedido de informações</string>
+    <string name="status_in_progress">Em resolução</string>
+    <string name="status_resolved">Resolvido</string>
+    <string name="status_closed">Encerrado</string>
+
+    <!-- Fotografias -->
+    <string name="incident_photo">Fotografia da ocorrência</string>
+    <string name="action_gallery">Galeria</string>
+    <string name="action_camera">Câmara</string>
+    <string name="action_remove_photo">Retirar fotografia</string>
+    <string name="label_photos">Fotografias e vídeos (%1$d/%2$d)</string>
+    <string name="error_media_required">Anexe pelo menos uma fotografia ou vídeo</string>
+    <string name="error_location_required">Toque no mapa para indicar o local da ocorrência</string>
+
+    <!-- Autenticação e perfis -->
+    <string name="login_title">Entrar no CityFix</string>
+    <string name="field_email">E-mail</string>
+    <string name="field_password">Palavra-passe</string>
+    <string name="field_name">Nome completo</string>
+    <string name="field_phone">Telefone</string>
+    <string name="field_nif">NIF</string>
+    <string name="field_impact_detection">Deteção de impactos</string>
+    <string name="role_citizen">Munícipe</string>
+    <string name="role_operator">Operador municipal</string>
+    <string name="operator_email_hint">As contas com e-mail @%1$s são registadas como operador municipal.</string>
+    <string name="register_pending_hint">A conta fica pendente até os serviços camarários a validarem pelo NIF.</string>
+    <string name="action_sign_in">Entrar</string>
+    <string name="action_forgot_password">Esqueceu-se da palavra-passe?</string>
+    <string name="action_create_account">Criar conta</string>
+    <string name="action_register">Registar</string>
+    <string name="action_sign_out">Sair</string>
+    <string name="action_login">Entrar</string>
+    <string name="action_profile">Perfil</string>
+    <string name="action_validate_users">Validar munícipes</string>
+    <string name="action_categories">Categorias</string>
+    <string name="action_activate">Ativar</string>
+    <string name="action_add_category">Adicionar categoria</string>
+    <string name="action_create_default_categories">Criar categorias de exemplo</string>
+    <string name="category_dialog_title">Categoria</string>
+    <string name="mfa_title">Código de verificação</string>
+    <string name="mfa_text">Enviámos um código de 6 dígitos para %1$s. É válido durante 10 minutos.</string>
+    <string name="field_code">Código de 6 dígitos</string>
+    <string name="action_resend_code">Enviar novo código</string>
+    <string name="mfa_code_sent">Novo código enviado. Veja a caixa de entrada e o spam.</string>
+    <string name="mfa_send_error">Não foi possível enviar o e-mail. Verifique a ligação e tente outra vez.</string>
+    <string name="action_confirm">Confirmar</string>
+    <string name="mfa_wrong_code">Código errado ou expirado. Tente outra vez ou peça um novo.</string>
+    <string name="profile_photo">Fotografia de perfil</string>
+    <string name="photo_optional">Fotografia (opcional)</string>
+    <string name="pending_title">Bem-vindo, %1$s</string>
+    <string name="pending_text">O seu registo está à espera de validação pelos serviços camarários.</string>
+    <string name="reset_sent">Enviámos um e-mail para definir uma palavra-passe nova.</string>
+    <string name="label_email">E-mail: %1$s</string>
+    <string name="label_nif">NIF: %1$s</string>
+    <string name="no_pending_users">Não há registos à espera de validação.</string>
+    <string name="filter_mine">As minhas</string>
+    <string name="filter_public">Públicas</string>
+    <string name="error_email">E-mail inválido</string>
+    <string name="error_password">A palavra-passe tem de ter pelo menos 6 caracteres</string>
+    <string name="error_name_empty">O nome não pode estar vazio</string>
+    <string name="error_phone">Telefone inválido (9 dígitos)</string>
+    <string name="error_nif">NIF inválido (9 dígitos)</string>
+    <string name="error_nif_used">Este NIF já está registado</string>
+    <string name="error_email_used">Este e-mail já está registado</string>
+    <string name="error_login">E-mail ou palavra-passe errados</string>
+    <string name="error_network">Sem ligação à internet</string>
+    <string name="error_generic">Ocorreu um erro. Tente novamente.</string>
+
+    <!-- Perfil anónimo: dashboard e área de 10 km -->
+    <string name="nav_dashboard">Painel</string>
+    <string name="nav_incidents">Ocorrências</string>
+    <string name="dashboard_area">Raio de 10 km · Praça da República</string>
+    <string name="kpi_avg_repair">Tempo médio de reparação</string>
+    <string name="kpi_total">Total de ocorrências</string>
+    <string name="kpi_active">Ativas</string>
+    <string name="kpi_days">%1$.1f dias</string>
+    <string name="kpi_percent">%1$d%%</string>
+    <string name="dashboard_public_title">Ocorrências públicas ativas</string>
+    <string name="action_see_all">Ver todas</string>
+    <string name="dashboard_privacy">Nas ocorrências públicas, o autor e a localização exata ficam ocultos.</string>
+    <string name="area_checking">A verificar a sua localização…</string>
+    <string name="area_permission_title">Localização necessária</string>
+    <string name="area_permission_text">Sem sessão iniciada, o CityFix só está disponível num raio de 10 km da Praça da República. Permita o acesso à localização para confirmarmos onde está.</string>
+    <string name="action_allow_location">Permitir localização</string>
+    <string name="action_open_settings">Abrir definições</string>
+    <string name="area_outside_title">Fora da área de serviço</string>
+    <string name="area_outside_text">Está a %1$.1f km da Praça da República. Sem sessão iniciada, o CityFix só está disponível num raio de 10 km.</string>
+    <string name="area_unavailable_title">Localização indisponível</string>
+    <string name="area_unavailable_text">Não foi possível obter a sua localização. Confirme que a localização está ligada e tente novamente.</string>
+    <string name="action_retry">Tentar novamente</string>
+    <string name="area_sign_in_hint">Com sessão iniciada pode usar o CityFix em qualquer lugar.</string>
+    <string name="label_address">Morada: %1$s</string>
+    <string name="label_approximate_area">Zona aproximada</string>
+    <string name="author_hidden">Autor oculto</string>
+    <string name="selected_location">Localização selecionada</string>
+    <string name="label_lat_lng">Lat %1$.4f, Lng %2$.4f</string>
+
+    <!-- Ciclo de vida do ticket (Parte A) -->
+    <string name="history_title">Histórico</string>
+    <string name="history_automatic">Encerrada automaticamente</string>
+    <string name="reopen_until">Resolvido – o munícipe pode reabrir até %1$s.</string>
+    <string name="closed_locked">Encerrado – arquivado e bloqueado.</string>
+    <string name="proof_title">Prova de resolução anexada pela equipa camarária</string>
+    <string name="proof_photo">Fotografia do trabalho concluído</string>
+    <string name="author_loading">A carregar os contactos do autor…</string>
+    <string name="author_unknown">Perfil do autor não encontrado.</string>
+    <string name="action_call">Ligar</string>
+    <string name="action_request_info">Pedir dados</string>
+    <string name="action_start_work">Iniciar obra</string>
+    <string name="action_resolve">Resolver + prova</string>
+    <string name="action_send">Enviar</string>
+    <string name="request_info_title">Pedir informações</string>
+    <string name="request_info_hint">O que precisa de saber?</string>
+    <string name="start_work_title">Iniciar os trabalhos?</string>
+    <string name="start_work_text">O autor passa a ver esta ocorrência como Em Resolução.</string>
+    <string name="resolve_title">Resolver ocorrência</string>
+    <string name="resolve_text">Anexe uma fotografia do trabalho concluído. O autor pode reabrir a ocorrência durante 5 dias.</string>
+    <string name="resolve_note_hint">Nota (opcional)</string>
+    <!-- Parte B: mensagens e reabertura -->
+    <string name="messages_title">Mensagens</string>
+    <string name="messages_empty">Ainda não há mensagens.</string>
+    <string name="messages_hint">Escreva uma mensagem</string>
+    <string name="messages_closed">Ocorrência encerrada: arquivada, sem mais mensagens.</string>
+    <string name="action_reopen">Reabrir</string>
+    <string name="reopen_title">Reabrir ocorrência</string>
+    <string name="reopen_text">Explique porque é que o problema não está resolvido. A ocorrência volta a Aberto.</string>
+    <string name="reopen_reason_hint">Justificação (obrigatória)</string>
+    <string name="reopen_reason_required">Escreva a justificação para reabrir.</string>
+    <string name="reopen_expired">Já não pode ser reaberta (passaram mais de 5 dias desde que foi resolvida).</string>
+    <string name="action_play_video">Reproduzir vídeo</string>
+    <string name="incident_video">Vídeo da ocorrência</string>
+    <string name="action_record_video">Vídeo</string>
+    <string name="register_location_title">A sua localização</string>
+    <string name="register_location_hint">Toque no mapa para indicar a sua localização (obrigatório). Não pode ser alterada depois.</string>
+    <string name="action_ask_clarification">Pedir esclarecimento</string>
+    <string name="clarify_title">Pedir esclarecimento à câmara</string>
+    <string name="clarify_text">Pergunte pela estimativa temporal ou pelo procedimento. Os serviços camarários serão notificados.</string>
+    <string name="clarify_hint">A sua pergunta</string>
+    <string name="group_joined">Já existe uma ocorrência igual a menos de 10 m. Passou a acompanhá-la (ocorrência de grupo).</string>
+    <string name="label_group">Grupo · %1$d munícipes</string>
+    <string name="label_group_detail">Ocorrência de grupo: %1$d munícipes acompanham este problema</string>
+    <string name="impact_prefill_hint">Sugerida depois de ser detetado um impacto forte. Confirme os dados e junte uma fotografia ou vídeo.</string>
+    <string name="channel_tickets">Atualizações das ocorrências</string>
+    <string name="channel_proximity">Equipa camarária por perto</string>
+    <string name="channel_impact">Deteção de impactos</string>
+    <string name="notif_status_text">O estado mudou para: %1$s</string>
+    <string name="notif_message_text">Nova mensagem sobre esta ocorrência.</string>
+    <string name="notif_new_incident_text">Nova ocorrência registada.</string>
+    <string name="notif_proximity_text">A equipa camarária está na área (a menos de 20 m). Pode acompanhar os trabalhos.</string>
+    <string name="notif_closing_text">Faltam 24 horas para poder reabrir esta ocorrência. Depois disso fica encerrada definitivamente.</string>
+    <string name="impact_title">Impacto forte detetado</string>
+    <string name="impact_text">Parece que passou por um buraco ou um ressalto perigoso. Quer reportar já uma anomalia no pavimento?</string>
+    <string name="action_report_now">Reportar já</string>
+    <string name="action_not_now">Agora não</string>
+    <string name="proximity_title">Alertas de proximidade</string>
+    <string name="proximity_text_foreground">Permita a localização para os autores serem avisados quando estiver a menos de 20 m da ocorrência.</string>
+    <string name="proximity_text_background">Escolha \"Permitir sempre\" para os alertas funcionarem também com a app fechada.</string>
+    <!-- Acessibilidade (rótulos das ações para o leitor de ecrã) -->
+    <string name="a11y_open_details">ver detalhes</string>
+    <string name="a11y_edit_category">editar categoria</string>
+</resources>

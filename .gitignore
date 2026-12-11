@@ -1,0 +1,29 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Contas de teste com credenciais (não partilhar no repositório)
+docs/CONTAS_DE_TESTE.md
+
+# Chave do Google Maps (vai no ZIP de entrega, não no Git)
+secrets.properties
+
+# Cloud Functions
+functions/node_modules/
+firebase-debug.log
+
+
+# IDE
+.idea/

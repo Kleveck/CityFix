@@ -1,0 +1,209 @@
+<resources>
+    <string name="app_name">CityFix</string>
+
+    <!-- Barra de topo -->
+    <string name="action_back">Back</string>
+    <string name="action_toggle_view">Toggle view</string>
+    <string name="action_add_incident">Report incident</string>
+
+    <!-- Lista -->
+    <string name="no_incidents">No incidents reported.</string>
+    <string name="no_media">No photo</string>
+
+    <!-- Detalhe -->
+    <string name="incident_not_found">Incident not found.</string>
+    <string name="action_edit_incident">Edit incident</string>
+    <string name="action_delete_incident">Delete incident</string>
+    <string name="label_category">Category: %1$s</string>
+    <string name="label_status">Status: %1$s</string>
+    <string name="label_situation">Situation: %1$s</string>
+    <string name="label_scope">Scope: %1$s</string>
+    <string name="label_coordinates">Coordinates: %1$s, %2$s</string>
+    <string name="no_coordinates">Location not set</string>
+    <string name="delete_title">Delete incident?</string>
+    <string name="delete_text">This incident will be permanently removed.</string>
+    <string name="delete_confirm">Delete</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Formulário -->
+    <string name="field_title">Title</string>
+    <string name="field_description">Description</string>
+    <string name="field_category">Category</string>
+    <string name="field_situation">Situation</string>
+    <string name="field_scope">Scope</string>
+    <string name="field_address">Address / Location</string>
+    <string name="label_select_location">Select location on map:</string>
+    <string name="action_save">Save</string>
+    <string name="error_title_empty">Title cannot be empty</string>
+    <string name="error_description_short">Description must have at least 10 characters</string>
+
+    <!-- Valores dos enums -->
+    <string name="situation_damage">Damage</string>
+    <string name="situation_malfunction">Malfunction</string>
+    <string name="situation_destruction">Destruction</string>
+    <string name="situation_theft">Theft</string>
+    <string name="scope_public">Public</string>
+    <string name="scope_private">Private</string>
+    <string name="status_open">Open</string>
+    <string name="status_info_requested">Information requested</string>
+    <string name="status_in_progress">In progress</string>
+    <string name="status_resolved">Resolved</string>
+    <string name="status_closed">Closed</string>
+
+    <!-- Fotografias -->
+    <string name="incident_photo">Incident photo</string>
+    <string name="action_gallery">Gallery</string>
+    <string name="action_camera">Camera</string>
+    <string name="action_remove_photo">Remove photo</string>
+    <string name="label_photos">Photos and videos (%1$d/%2$d)</string>
+    <string name="error_media_required">Attach at least one photo or video</string>
+    <string name="error_location_required">Tap the map to set the incident location</string>
+
+    <!-- Autenticação e perfis -->
+    <string name="login_title">Sign in to CityFix</string>
+    <string name="field_email">E-mail</string>
+    <string name="field_password">Password</string>
+    <string name="field_name">Full name</string>
+    <string name="field_phone">Phone</string>
+    <string name="field_nif">NIF (tax number)</string>
+    <string name="field_impact_detection">Impact detection</string>
+    <string name="role_citizen">Citizen</string>
+    <string name="role_operator">Municipal operator</string>
+    <string name="operator_email_hint">Accounts with an e-mail address @%1$s are registered as municipal operators.</string>
+    <string name="register_pending_hint">Your account stays pending until the municipal services validate it by NIF.</string>
+    <string name="action_sign_in">Sign in</string>
+    <string name="action_forgot_password">Forgot password?</string>
+    <string name="action_create_account">Create account</string>
+    <string name="action_register">Register</string>
+    <string name="action_sign_out">Sign out</string>
+    <string name="action_login">Sign in</string>
+    <string name="action_profile">Profile</string>
+    <string name="action_validate_users">Validate citizens</string>
+    <string name="action_categories">Categories</string>
+    <string name="action_activate">Activate</string>
+    <string name="action_add_category">Add category</string>
+    <string name="action_create_default_categories">Create example categories</string>
+    <string name="category_dialog_title">Category</string>
+    <string name="mfa_title">Verification code</string>
+    <string name="mfa_text">We sent a 6-digit code to %1$s. It is valid for 10 minutes.</string>
+    <string name="field_code">6-digit code</string>
+    <string name="action_resend_code">Send a new code</string>
+    <string name="mfa_code_sent">New code sent. Check your inbox and spam folder.</string>
+    <string name="mfa_send_error">Could not send the email. Check the connection and try again.</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="mfa_wrong_code">Wrong or expired code. Try again or ask for a new one.</string>
+    <string name="profile_photo">Profile photo</string>
+    <string name="photo_optional">Photo (optional)</string>
+    <string name="pending_title">Welcome, %1$s</string>
+    <string name="pending_text">Your registration is waiting to be validated by the municipal services.</string>
+    <string name="reset_sent">We sent you an e-mail to set a new password.</string>
+    <string name="label_email">E-mail: %1$s</string>
+    <string name="label_nif">NIF: %1$s</string>
+    <string name="no_pending_users">No registrations waiting for validation.</string>
+    <string name="filter_mine">My incidents</string>
+    <string name="filter_public">Public</string>
+    <string name="error_email">Invalid e-mail address</string>
+    <string name="error_password">Password must have at least 6 characters</string>
+    <string name="error_name_empty">Name cannot be empty</string>
+    <string name="error_phone">Invalid phone number (9 digits)</string>
+    <string name="error_nif">Invalid NIF (9 digits)</string>
+    <string name="error_nif_used">This NIF is already registered</string>
+    <string name="error_email_used">This e-mail is already registered</string>
+    <string name="error_login">Wrong e-mail or password</string>
+    <string name="error_network">No internet connection</string>
+    <string name="error_generic">Something went wrong. Try again.</string>
+
+    <!-- Perfil anónimo: dashboard e área de 10 km -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_incidents">Incidents</string>
+    <string name="dashboard_area">10 km radius · Praça da República</string>
+    <string name="kpi_avg_repair">Average repair time</string>
+    <string name="kpi_total">Total incidents</string>
+    <string name="kpi_active">Active</string>
+    <string name="kpi_days">%1$.1f days</string>
+    <string name="kpi_percent">%1$d%%</string>
+    <string name="kpi_unavailable" translatable="false">—</string>
+    <string name="dashboard_public_title">Active public incidents</string>
+    <string name="action_see_all">See all</string>
+    <string name="dashboard_privacy">Authors and exact locations are hidden in public incidents.</string>
+    <string name="area_checking">Checking your location…</string>
+    <string name="area_permission_title">Location needed</string>
+    <string name="area_permission_text">Without signing in, CityFix is only available within 10 km of Praça da República. Allow location access so we can confirm where you are.</string>
+    <string name="action_allow_location">Allow location</string>
+    <string name="action_open_settings">Open settings</string>
+    <string name="area_outside_title">Outside the service area</string>
+    <string name="area_outside_text">You are %1$.1f km from Praça da República. Without signing in, CityFix is only available within 10 km.</string>
+    <string name="area_unavailable_title">Location unavailable</string>
+    <string name="area_unavailable_text">We could not get your location. Check that location is turned on and try again.</string>
+    <string name="action_retry">Try again</string>
+    <string name="area_sign_in_hint">Registered users can use CityFix anywhere.</string>
+    <string name="label_address">Address: %1$s</string>
+    <string name="label_approximate_area">Approximate area</string>
+    <string name="author_hidden">Author hidden</string>
+    <string name="selected_location">Selected location</string>
+    <string name="label_lat_lng">Lat %1$.4f, Lng %2$.4f</string>
+
+    <!-- Ciclo de vida do ticket (Parte A) -->
+    <string name="history_title">History</string>
+    <string name="history_automatic">Closed automatically</string>
+    <string name="reopen_until">Resolved – the citizen can reopen until %1$s.</string>
+    <string name="closed_locked">Closed – archived and locked.</string>
+    <string name="proof_title">Resolution proof attached by the municipal team</string>
+    <string name="proof_photo">Photo of the completed work</string>
+    <string name="author_loading">Loading the author\'s contacts…</string>
+    <string name="author_unknown">Author profile not found.</string>
+    <string name="action_call">Call</string>
+    <string name="action_request_info">Request info</string>
+    <string name="action_start_work">Start work</string>
+    <string name="action_resolve">Resolve + proof</string>
+    <string name="action_send">Send</string>
+    <string name="request_info_title">Request information</string>
+    <string name="request_info_hint">What do you need to know?</string>
+    <string name="start_work_title">Start work?</string>
+    <string name="start_work_text">The author will see this incident as In Progress.</string>
+    <string name="resolve_title">Resolve incident</string>
+    <string name="resolve_text">Attach a photo of the completed work. The author can reopen the incident within 5 days.</string>
+    <string name="resolve_note_hint">Note (optional)</string>
+    <!-- Parte B: mensagens e reabertura -->
+    <string name="messages_title">Messages</string>
+    <string name="messages_empty">No messages yet.</string>
+    <string name="messages_hint">Write a message</string>
+    <string name="messages_closed">Incident closed: archived, no more messages.</string>
+    <string name="action_reopen">Reopen</string>
+    <string name="reopen_title">Reopen incident</string>
+    <string name="reopen_text">Explain why the problem is not solved. The incident goes back to Open.</string>
+    <string name="reopen_reason_hint">Reason (required)</string>
+    <string name="reopen_reason_required">Write the reason for reopening.</string>
+    <string name="reopen_expired">It can no longer be reopened (more than 5 days after being resolved).</string>
+    <string name="action_play_video">Play video</string>
+    <string name="incident_video">Incident video</string>
+    <string name="action_record_video">Video</string>
+    <string name="register_location_title">Your location</string>
+    <string name="register_location_hint">Tap the map to set your location (required). It cannot be changed later.</string>
+    <string name="action_ask_clarification">Ask for clarification</string>
+    <string name="clarify_title">Ask the municipality</string>
+    <string name="clarify_text">Ask about the time estimate or the procedure. The municipal services will be notified.</string>
+    <string name="clarify_hint">Your question</string>
+    <string name="group_joined">A similar incident already exists less than 10 m away. You are now following it (group incident).</string>
+    <string name="label_group">Group · %1$d citizens</string>
+    <string name="label_group_detail">Group incident: %1$d citizens follow this problem</string>
+    <string name="impact_prefill_hint">Suggested after a strong impact was detected. Check the details and add a photo or video.</string>
+    <string name="channel_tickets">Incident updates</string>
+    <string name="channel_proximity">Municipal team nearby</string>
+    <string name="channel_impact">Impact detection</string>
+    <string name="notif_status_text">Status changed to: %1$s</string>
+    <string name="notif_message_text">New message about this incident.</string>
+    <string name="notif_new_incident_text">New incident reported.</string>
+    <string name="notif_proximity_text">The municipal team is in the area (less than 20 m). You can follow the work.</string>
+    <string name="notif_closing_text">24 hours left to reopen this incident. After that it will be closed for good.</string>
+    <string name="impact_title">Strong impact detected</string>
+    <string name="impact_text">It looks like you went over a pothole or a dangerous bump. Do you want to report a road surface problem now?</string>
+    <string name="action_report_now">Report now</string>
+    <string name="action_not_now">Not now</string>
+    <string name="proximity_title">Proximity alerts</string>
+    <string name="proximity_text_foreground">Allow location so authors are told when you are less than 20 m from their incident.</string>
+    <string name="proximity_text_background">Choose \"Allow all the time\" so the alerts also work with the app closed.</string>
+    <!-- Acessibilidade (rótulos das ações para o leitor de ecrã) -->
+    <string name="a11y_open_details">open details</string>
+    <string name="a11y_edit_category">edit category</string>
+</resources>
